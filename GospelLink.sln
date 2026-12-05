@@ -3,7 +3,7 @@ Microsoft Visual Studio Solution File, Format Version 12.00
 # Visual Studio Version 17
 VisualStudioVersion = 17.13.35919.96 d17.13
 MinimumVisualStudioVersion = 10.0.40219.1
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "GospelLink", "GospelLink\GospelLink.csproj", "{A6D3FA5A-2CA5-43D1-A8BA-0983838C9E0C}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "GospelLink", "GospelLink.csproj", "{A6D3FA5A-2CA5-43D1-A8BA-0983838C9E0C}"
 EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
